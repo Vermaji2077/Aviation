@@ -1,0 +1,45 @@
+.header_section {
+  position: relative;
+  z-index: 10;
+}
+
+.header_top {
+  background-color: #051922;
+  padding: 10px 0;
+  color: #fff;
+}
+
+.contact_link-container a {
+  margin-right: 20px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.header_bottom {
+  background-color: #f8f8f8;
+  padding: 15px 0;
+}
+
+.navbar-brand span {
+  font-weight: bold;
+  font-size: 24px;
+  color: #000;
+}
+
+.navbar-nav .nav-link {
+  color: #000 !important;
+  font-weight: 500;
+  padding: 8px 16px;
+}
+.navbar-nav .nav-link {
+  color: #000 !important; /* Make visible on light background */
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #007bff !important;  /* Blue on hover */
+  background-color: #f1f1f1;  /* Light background on hover */
+  border-radius: 5px;
+}
